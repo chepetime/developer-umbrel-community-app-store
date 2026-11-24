@@ -4,7 +4,7 @@ name: MiroTalk P2P
 tagline: Anonymous video calls in the browser, peer to peer
 icon: https://raw.githubusercontent.com/chepetime/developer-umbrel-community-app-store/master/chepetime-mirotalk/icon.svg
 category: social
-version: "1.9.15-77"
+version: "1.9.15-78"
 port: 46260
 description: >-
   Share a link, and whoever opens it is in the call. No accounts, no
@@ -40,9 +40,12 @@ repo: https://github.com/miroslavpejic85/mirotalk
 support: https://github.com/miroslavpejic85/mirotalk/issues
 gallery: []
 releaseNotes: >-
-  Picks up 2 upstream changes to MiroTalk P2P (build of 23 Nov 2026): Add
-  optional 12-hour AM/PM time format; Hide Speech and Edit on image/GIF
-  messages and make Copy copy the image URL, including in ChatGPT chat.
+  Picks up 8 upstream changes to MiroTalk P2P (build of 24 Nov 2026): Add
+  Share media to the extra buttons menu, before File sharing
+  (SHOW_SHARE_MEDIA_BUTTON); Keep the buttons bar visible by default on all
+  devices (can be turned off from settings or the extra buttons menu); Show
+  shared video/audio as a pinnable grid tile with synced play/pause/seek,
+  fix mp3 controls and the autoplay-blocked prompt; and 5 more.
 
 dependencies: []
 path: ""
