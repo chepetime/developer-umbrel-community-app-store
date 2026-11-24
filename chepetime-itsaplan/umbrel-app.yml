@@ -6,7 +6,7 @@ name: It's a Plan
 tagline: Issue tracker where AI agents take issues like teammates
 icon: https://raw.githubusercontent.com/chepetime/developer-umbrel-community-app-store/master/chepetime-itsaplan/icon.svg
 category: developer
-version: "1.10.0-5"
+version: "1.10.0-6"
 port: 36263
 description: >-
   It's a Plan is an open-source issue tracker in the vein of Linear and Jira:
@@ -41,8 +41,10 @@ repo: https://github.com/croffasia/itsaplan
 support: https://github.com/croffasia/itsaplan/issues
 gallery: []
 releaseNotes: >-
-  Upstream re-published postgres:17-alpine without changing the image, so
-  nothing in the app changes.
+  Picks up 33 upstream changes to It's a Plan (build of 23 Nov 2026): Ask
+  the instance owner once to list the company on itsaplan.dev; Let an
+  extension add actions and groups to an internal agent's catalog; Add
+  Italian (it) interface language; and 30 more.
 dependencies: []
 path: ""
 defaultUsername: ""
