@@ -6,7 +6,7 @@ name: Multica
 tagline: Assign issues to coding agents like teammates
 icon: https://raw.githubusercontent.com/chepetime/developer-umbrel-community-app-store/master/chepetime-multica/icon.svg
 category: developer
-version: "0.4.32-26"
+version: "0.4.32-27"
 port: 46258
 description: >-
   Multica is an issue tracker whose assignees can be AI coding agents. You
@@ -49,13 +49,8 @@ repo: https://github.com/multica-ai/multica
 support: https://github.com/multica-ai/multica/issues
 gallery: []
 releaseNotes: >-
-  Picks up 100 upstream changes to Multica (build of 23 Nov 2026): Desktop
-  mark-unread/delete, J/K/U triage shortcuts, and archive-all confirmation
-  (MUL-9981); Add multica quick-action management and run commands
-  (MUL-9985); Check:ui-outlines catches focus rings outline-none cancels
-  (MUL-9983); and 97 more. Picks up upstream's rebuild of redis:8-alpine (23
-  Nov 2026), with no version change; that is usually base-image and security
-  updates.
+  Upstream re-published Multica:1.31-alpine without changing the image, so
+  nothing in the app changes.
 
 dependencies: []
 path: ""
