@@ -4,7 +4,7 @@ name: draw.io
 tagline: Diagramming in the browser, with nothing leaving your network
 icon: https://raw.githubusercontent.com/chepetime/developer-umbrel-community-app-store/master/chepetime-drawio/icon.svg
 category: developer
-version: "32.7.4-1"
+version: "32.7.7"
 port: 36262
 description: >-
   draw.io is the diagram editor behind diagrams.net: flowcharts, network
@@ -32,16 +32,7 @@ repo: https://github.com/jgraph/docker-drawio
 support: https://github.com/jgraph/docker-drawio/issues
 gallery: []
 releaseNotes: >-
-  Picks up 3 upstream changes to draw.io (build of 23 Nov 2026): Escape
-  every value the entrypoint writes into a PreConfig.js string: the server
-  and base URLs, the Google, OneDrive and GitLab values and the
-  Content-Security-Policy, so a quote, backslash or line break in one cannot
-  break the file and drop every DRAWIO_* setting; Escape ' and \ in
-  DRAWIO_APP_ICON_URL, DRAWIO_VIEWER_URL and DRAWIO_LIGHTBOX_URL before
-  writing them into PreConfig.js, so a URL with a quote cannot break the
-  file and drop every DRAWIO_* setting [jgraph/drawio#5846]; Add
-  DRAWIO_APP_ICON_URL: the page the app icon opens instead of a draw.io page
-  [jgraph/drawio#5846].
+  draw.io updated from 32.7.4 to 32.7.7.
 dependencies: []
 path: ""
 defaultUsername: ""
