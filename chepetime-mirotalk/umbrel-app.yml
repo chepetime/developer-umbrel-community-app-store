@@ -4,7 +4,7 @@ name: MiroTalk P2P
 tagline: Anonymous video calls in the browser, peer to peer
 icon: https://raw.githubusercontent.com/chepetime/developer-umbrel-community-app-store/master/chepetime-mirotalk/icon.svg
 category: social
-version: "1.9.15-79"
+version: "1.9.15-80"
 port: 46260
 description: >-
   Share a link, and whoever opens it is in the call. No accounts, no
@@ -40,12 +40,12 @@ repo: https://github.com/miroslavpejic85/mirotalk
 support: https://github.com/miroslavpejic85/mirotalk/issues
 gallery: []
 releaseNotes: >-
-  Picks up 11 upstream changes to MiroTalk P2P (build of 25 Nov 2026): Show
-  speaking ring and mixer bars in the participants list; Highlight the
-  active speaker's tile with a border (Settings toggle, on by default) and
-  keep the pinned tile flush so the ring isn't clipped; Show layout icons in
-  the participant view, pin position and screen-share camera settings
-  selects; and 8 more.
+  Picks up 9 upstream changes to MiroTalk P2P (build of 26 Nov 2026):
+  Installable app with web app manifest, small service worker (offline page
+  fallback) and PNG icons, configurable via PWA_* env; Esc closes Chat Emoji
+  and Room Reactions pickers; Add mic, cam, raise hand and leave controls to
+  the Document PiP footer, synced with the bottom buttons, and keep the
+  window open without video; and 6 more.
 
 dependencies: []
 path: ""
