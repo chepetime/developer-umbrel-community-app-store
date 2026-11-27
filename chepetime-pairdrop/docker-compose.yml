@@ -29,7 +29,7 @@ services:
 
   server:
     # Multi-arch index digest (amd64, arm64).
-    image: linuxserver/pairdrop:1.11.2@sha256:60daccfe8b940964fecac81995fda0d9d28f7b983ec50c0dfd56aec65db3cf12
+    image: linuxserver/pairdrop:1.11.3@sha256:602f129d47ce5e823d29eff77357e2154889a1a8230c936cb3ef90f25d9887aa
     environment:
       PUID: 1000
       PGID: 1000
