@@ -32,8 +32,8 @@ developer: jorenn92
 website: https://docs.maintainerr.info
 submitter: ChepeTime
 submission: https://github.com/chepetime/developer-umbrel-community-app-store
-repo: https://github.com/jorenn92/Maintainerr
-support: https://github.com/jorenn92/Maintainerr/issues
+repo: https://github.com/Maintainerr/Maintainerr
+support: https://github.com/Maintainerr/Maintainerr/issues
 gallery: []
 releaseNotes: >-
   Maintainerr updated from 3.32.0 to 3.33.0 (78 commits), including: Add
