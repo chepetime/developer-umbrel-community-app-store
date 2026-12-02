@@ -4,7 +4,7 @@ name: MiroTalk P2P
 tagline: Anonymous video calls in the browser, peer to peer
 icon: https://raw.githubusercontent.com/chepetime/developer-umbrel-community-app-store/master/chepetime-mirotalk/icon.svg
 category: social
-version: "1.9.15-81"
+version: "1.9.15-82"
 port: 46260
 description: >-
   Share a link, and whoever opens it is in the call. No accounts, no
@@ -40,12 +40,10 @@ repo: https://github.com/miroslavpejic85/mirotalk
 support: https://github.com/miroslavpejic85/mirotalk/issues
 gallery: []
 releaseNotes: >-
-  Picks up 2 upstream changes to MiroTalk P2P (build of 26 Nov 2026): Share
-  a video or audio file from your device, streamed as your screen share with
-  its own screen audio track, with play/pause, seek and local mute controls
-  on your tile, via Local file in Share Audio/Video and Settings > Share
-  media; Send screen share audio as its own track instead of mixing it into
-  the mic, with a separate local volume slider on the screen tile.
+  Picks up 6 upstream changes to MiroTalk P2P (build of 1 Dec 2026): Add M
+  keyboard shortcut to open Share media (respects presenter rules), listed
+  in Settings > Shortcuts; RemovePeer; Show the ICE path in use, not
+  gathered candidates - Fixes #358; and 3 more.
 
 dependencies: []
 path: ""
