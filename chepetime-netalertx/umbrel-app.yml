@@ -6,7 +6,7 @@ name: NetAlertX
 tagline: Know every device on your network, and get told when a new one joins
 icon: https://raw.githubusercontent.com/chepetime/developer-umbrel-community-app-store/master/chepetime-netalertx/icon.svg
 category: networking
-version: "26.11.0"
+version: "26.11.1"
 port: 20211
 description: >-
   NetAlertX scans your network continuously and keeps a record of every device
@@ -48,11 +48,9 @@ support: https://github.com/jokob-sk/NetAlertX/issues
 # with our own captures of a running instance.
 gallery: []
 releaseNotes: >-
-  NetAlertX updated from 26.10.28 to 26.11.0 (108 commits), including:
-  Address review feedback on security, config descriptions, and docs; Harden
-  LDAP security, fix rate-limiting, and resolve PR feedback; Harden LDAP
-  login, fix session issues, and stabilize tests. Release notes:
-  https://github.com/netalertx/NetAlertX/releases/tag/v26.11.0
+  NetAlertX updated from 26.11.0 to 26.11.1 (5 commits), including:
+  BE+TESTS: healthcheck fix #1898. Release notes:
+  https://github.com/netalertx/NetAlertX/releases/tag/v26.11.1
 
 dependencies: []
 path: ""
