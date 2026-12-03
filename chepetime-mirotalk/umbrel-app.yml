@@ -4,7 +4,7 @@ name: MiroTalk P2P
 tagline: Anonymous video calls in the browser, peer to peer
 icon: https://raw.githubusercontent.com/chepetime/developer-umbrel-community-app-store/master/chepetime-mirotalk/icon.svg
 category: social
-version: "1.9.15-82"
+version: "1.9.15-83"
 port: 46260
 description: >-
   Share a link, and whoever opens it is in the call. No accounts, no
@@ -40,10 +40,13 @@ repo: https://github.com/miroslavpejic85/mirotalk
 support: https://github.com/miroslavpejic85/mirotalk/issues
 gallery: []
 releaseNotes: >-
-  Picks up 6 upstream changes to MiroTalk P2P (build of 1 Dec 2026): Add M
-  keyboard shortcut to open Share media (respects presenter rules), listed
-  in Settings > Shortcuts; RemovePeer; Show the ICE path in use, not
-  gathered candidates - Fixes #358; and 3 more.
+  Picks up 6 upstream changes to MiroTalk P2P (build of 2 Dec 2026): Clearer
+  Share Video or Audio popup with live link check, supported formats hint,
+  file card with drag and drop, and youtu.be link support; Load axios with
+  defer instead of async so it is ready before client.js; Use
+  CHATGPT_BASE_PATH (was ignored) so local OpenAI-compatible models like
+  Ollama and LM Studio work, add CHATGPT_TIMEOUT (default 2 min); and 3
+  more.
 
 dependencies: []
 path: ""
