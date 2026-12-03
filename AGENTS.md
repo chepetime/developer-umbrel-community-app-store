@@ -676,7 +676,7 @@ reading-progress server. One Node + SQLite container. Added 2026-11-18 at
 ```yaml
 id: chepetime-crosspoint-sync
 port: 36264
-image: ghcr.io/crosspoint-reader/crosspoint-sync:0.3.0@sha256:472d54e8f1c3579509178c846b55674325e928831d5c6eee9e0b5130879328a1
+image: ghcr.io/crosspoint-reader/crosspoint-sync:0.4.0@sha256:2974b632ebe43cd04656af46892591652784898f59434eda2c5f823ba514b0c9
 ```
 
 **`PROXY_AUTH_ADD: "false"`, the first app here with no Umbrel login at
