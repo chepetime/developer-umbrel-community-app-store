@@ -4,7 +4,7 @@ name: MiroTalk P2P
 tagline: Anonymous video calls in the browser, peer to peer
 icon: https://raw.githubusercontent.com/chepetime/developer-umbrel-community-app-store/master/chepetime-mirotalk/icon.svg
 category: social
-version: "1.9.15-83"
+version: "1.9.15-84"
 port: 46260
 description: >-
   Share a link, and whoever opens it is in the call. No accounts, no
@@ -40,13 +40,15 @@ repo: https://github.com/miroslavpejic85/mirotalk
 support: https://github.com/miroslavpejic85/mirotalk/issues
 gallery: []
 releaseNotes: >-
-  Picks up 6 upstream changes to MiroTalk P2P (build of 2 Dec 2026): Clearer
-  Share Video or Audio popup with live link check, supported formats hint,
-  file card with drag and drop, and youtu.be link support; Load axios with
-  defer instead of async so it is ready before client.js; Use
-  CHATGPT_BASE_PATH (was ignored) so local OpenAI-compatible models like
-  Ollama and LM Studio work, add CHATGPT_TIMEOUT (default 2 min); and 3
-  more.
+  Picks up 4 upstream changes to MiroTalk P2P (build of 3 Dec 2026): Add
+  scripts/sync-env.sh to update in place without a fresh install, append new
+  .env.template options with their defaults (existing values never changed,
+  backup first, --dry-run), check config.js for syntax errors and template
+  drift, same as MiroTalk Admin `Sync env template`; Hide header Support
+  link when SHOW_SUPPORT_US=false; No global name clashes, no crash without
+  #snow-container, clicks pass through the snow, disabled outside
+  December/January and for prefers-reduced-motion, removed on the first
+  click; and 1 more.
 
 dependencies: []
 path: ""
