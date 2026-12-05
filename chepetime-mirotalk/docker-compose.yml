@@ -34,7 +34,7 @@ services:
     # The store version tracks package.json (1.9.15 at the time of pinning);
     # when the digest moves under `latest`, check-image-updates adds a `-N`
     # store revision because there is no tag to read a version from.
-    image: mirotalk/p2p:latest@sha256:66acc3ccbfc3c3f0c461d7f236bea0414ac0a9e15fee6f8d190608f42e84ebb0
+    image: mirotalk/p2p:latest@sha256:ea202beea9c71eb9d702a9027a0eb1a4e4199a334d81fd9d12b25ffb5162bb45
     environment:
       # --- How configuration resolves here -----------------------------------
       #
