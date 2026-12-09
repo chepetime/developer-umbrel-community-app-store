@@ -6,7 +6,7 @@ name: CrossPoint Sync
 tagline: Reading progress, stats and highlights for KOReader and CrossPoint
 icon: https://raw.githubusercontent.com/chepetime/developer-umbrel-community-app-store/master/chepetime-crosspoint-sync/icon.png
 category: media
-version: "0.4.0"
+version: "0.5.1"
 port: 36264
 description: >-
   CrossPoint Sync is a reading-progress server for e-readers. It speaks the
@@ -41,11 +41,10 @@ repo: https://github.com/crosspoint-reader/crosspoint-sync
 support: https://github.com/crosspoint-reader/crosspoint-sync/issues
 gallery: []
 releaseNotes: >-
-  CrossPoint Sync updated from 0.3.0 to 0.4.0 (30 commits), including: List
-  finished books without synced positions; Fix connector sync bugs: first
-  match, BookOrbit EPUB choice, Reader progress and listing, healthz
-  version; Release 0.4.0. Release notes:
-  https://github.com/crosspoint-reader/crosspoint-sync/releases/tag/v0.4.0
+  CrossPoint Sync updated from 0.4.0 to 0.5.1 (23 commits), including: Sign
+  out other sessions when the password changes; Release 0.5.1; Increment iOS
+  build number to 41. Release notes:
+  https://github.com/crosspoint-reader/crosspoint-sync/releases/tag/v0.5.1
 dependencies: []
 path: "/app/"
 defaultUsername: ""
