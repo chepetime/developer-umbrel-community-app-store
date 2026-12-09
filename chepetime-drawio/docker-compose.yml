@@ -29,7 +29,7 @@ services:
 
   web:
     # Multi-arch index digest (amd64, arm64).
-    image: jgraph/drawio:32.8.2@sha256:dfa207a30dfa4a2e664bc4571691c674324d97bd0c46edf7cbb7a151fa433076
+    image: jgraph/drawio:32.8.3@sha256:5a022a7a46622e2affee26a7c3128b91dd380cd8b1b5934a94e3195f590a18ba
     # Optional. Example:
     #   nano ~/umbrel/app-data/chepetime-drawio/secrets.env
     #   DRAWIO_SERVER_URL=https://draw.example.com/
