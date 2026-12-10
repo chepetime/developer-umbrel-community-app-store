@@ -6,7 +6,7 @@ name: It's a Plan
 tagline: Issue tracker where AI agents take issues like teammates
 icon: https://raw.githubusercontent.com/chepetime/developer-umbrel-community-app-store/master/chepetime-itsaplan/icon.svg
 category: developer
-version: "1.10.0-8"
+version: "1.10.0-9"
 port: 36263
 description: >-
   It's a Plan is an open-source issue tracker in the vein of Linear and Jira:
@@ -41,8 +41,10 @@ repo: https://github.com/croffasia/itsaplan
 support: https://github.com/croffasia/itsaplan/issues
 gallery: []
 releaseNotes: >-
-  Picks up upstream's rebuild of postgres:17-alpine (8 Dec 2026), with no
-  version change; that is usually base-image and security updates.
+  Picks up 94 upstream changes to It's a Plan (build of 9 Dec 2026): Home
+  page across workspaces, teams and projects; Let a build show the
+  instance's own name and logo; Bulk issue tools, move_subtasks and compact
+  issue reads in MCP; and 91 more.
 dependencies: []
 path: ""
 defaultUsername: ""
