@@ -9,7 +9,7 @@ services:
   server:
     # Upstream moved the package from jorenn92/maintainerr to the org path;
     # both resolve to the same digest today. Multi-arch index digest.
-    image: ghcr.io/maintainerr/maintainerr:3.33.0@sha256:124b53cfec9c17dae03a69243b0a2e7b6de740150112b5210b784ce8fa0a2852
+    image: ghcr.io/maintainerr/maintainerr:3.34.0@sha256:89dc965ed21a531b30580219ba3b9903bcc201427f8abf2efc5ff2b2ffec4e2f
     # Upstream requires /opt/data to be writable by this uid, and Umbrel
     # creates app data as 1000:1000, so the two already agree.
     user: "1000:1000"
