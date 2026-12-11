@@ -6,7 +6,7 @@ name: Multica
 tagline: Assign issues to coding agents like teammates
 icon: https://raw.githubusercontent.com/chepetime/developer-umbrel-community-app-store/master/chepetime-multica/icon.svg
 category: developer
-version: "0.4.32-31"
+version: "0.4.32-32"
 port: 46258
 description: >-
   Multica is an issue tracker whose assignees can be AI coding agents. You
@@ -49,11 +49,8 @@ repo: https://github.com/multica-ai/multica
 support: https://github.com/multica-ai/multica/issues
 gallery: []
 releaseNotes: >-
-  Picks up 100 upstream changes to Multica (build of 9 Dec 2026): Managed
-  Bot agent Git identity and triggerer attribution (MUL-10855); P2
-  high-visibility motion polish for OTP login, API tokens, and Billing
-  (MUL-10899); P1 high-frequency motion polish across chat, breadcrumbs,
-  editor, docs, and inbox (MUL-10899); and 97 more.
+  Upstream re-published redis:8-alpine without changing the image, so
+  nothing in the app changes.
 
 dependencies: []
 path: ""
