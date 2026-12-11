@@ -4,7 +4,7 @@ name: MiroTalk P2P
 tagline: Anonymous video calls in the browser, peer to peer
 icon: https://raw.githubusercontent.com/chepetime/developer-umbrel-community-app-store/master/chepetime-mirotalk/icon.svg
 category: social
-version: "1.9.15-90"
+version: "1.9.15-91"
 port: 46260
 description: >-
   Share a link, and whoever opens it is in the call. No accounts, no
@@ -40,9 +40,11 @@ repo: https://github.com/miroslavpejic85/mirotalk
 support: https://github.com/miroslavpejic85/mirotalk/issues
 gallery: []
 releaseNotes: >-
-  Picks up 2 upstream changes to MiroTalk P2P (build of 10 Dec 2026):
-  Translate Customize Room page, add SHOW_SNOW toggle; Ignore horizontal
-  wheel on video zoom, update dep.
+  Picks up 7 upstream changes to MiroTalk P2P (build of 11 Dec 2026): Pin
+  the whiteboard into the video layout; fix(annotations): refit drawings on
+  video resolution change; Excalidraw-like per-user zoom/pan, full-size
+  canvas, screen-space grid, add tests; Redirect /join without query
+  parameters to the home page; and 4 more.
 
 dependencies: []
 path: ""
