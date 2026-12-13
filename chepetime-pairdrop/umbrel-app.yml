@@ -4,7 +4,7 @@ name: PairDrop
 tagline: Send files between any two devices on your network, from the browser
 icon: https://raw.githubusercontent.com/chepetime/developer-umbrel-community-app-store/master/chepetime-pairdrop/icon.svg
 category: files
-version: "1.11.3"
+version: "1.11.3-1"
 port: 46257
 description: >-
   PairDrop moves files between devices that have nothing else in common.
@@ -32,7 +32,8 @@ repo: https://github.com/schlagmichdoch/PairDrop
 support: https://github.com/schlagmichdoch/PairDrop/issues
 gallery: []
 releaseNotes: >-
-  PairDrop updated from 1.11.2 to 1.11.3.
+  The PairDrop image was rebuilt upstream as v1.11.3-ls152 (was
+  v1.11.3-ls151), published 13 Dec 2026.
 
 dependencies: []
 path: ""
