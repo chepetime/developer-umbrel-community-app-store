@@ -56,7 +56,7 @@ services:
     restart: on-failure
 
   db:
-    image: postgres:16-alpine@sha256:38fc304aa5b136f221507ef048367b45c83eb46f171b72bb944de128966a79d6
+    image: postgres:16-alpine@sha256:32d89e53fae4fdd5b1dfc4d5b3bab30ddc63bc11828467ac89f80e4fcb9ae585
     stop_grace_period: 1m
     environment:
       POSTGRES_DB: goose
