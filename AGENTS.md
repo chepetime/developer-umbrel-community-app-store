@@ -343,7 +343,7 @@ is no source repo of ours and no release to publish — only the pin moves.
 ```yaml
 id: chepetime-netalertx
 port: 20211
-image: jokobsk/netalertx:26.11.1@sha256:8d72d553b7995fee7f8685ad138c49f7aa743480fd4a420fbb127950ba3d230d
+image: jokobsk/netalertx:26.12.0@sha256:f3992477bccf3d927401d59c4afc055fc32ca7f9dfbd8b3c4954a1adf03f9088
 ```
 
 Four things differ from the Billow/Goose shape. Each looks like a bug to

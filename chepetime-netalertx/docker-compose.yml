@@ -13,7 +13,7 @@ services:
   server:
     # Multi-arch index digest (amd64, arm64, arm), so one pin covers Umbrel
     # Home and Raspberry Pi. Update tag and digest together.
-    image: jokobsk/netalertx:26.11.1@sha256:8d72d553b7995fee7f8685ad138c49f7aa743480fd4a420fbb127950ba3d230d
+    image: jokobsk/netalertx:26.12.0@sha256:f3992477bccf3d927401d59c4afc055fc32ca7f9dfbd8b3c4954a1adf03f9088
     # Required. NetAlertX finds devices with arp-scan, nmap and nbtscan
     # against the real LAN; bridged, it would only see Docker's own subnet.
     network_mode: host
