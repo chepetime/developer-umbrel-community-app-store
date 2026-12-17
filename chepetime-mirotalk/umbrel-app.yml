@@ -4,7 +4,7 @@ name: MiroTalk P2P
 tagline: Anonymous video calls in the browser, peer to peer
 icon: https://raw.githubusercontent.com/chepetime/developer-umbrel-community-app-store/master/chepetime-mirotalk/icon.svg
 category: social
-version: "1.9.15-93"
+version: "1.9.15-94"
 port: 46260
 description: >-
   Share a link, and whoever opens it is in the call. No accounts, no
@@ -40,10 +40,11 @@ repo: https://github.com/miroslavpejic85/mirotalk
 support: https://github.com/miroslavpejic85/mirotalk/issues
 gallery: []
 releaseNotes: >-
-  Picks up 3 upstream changes to MiroTalk P2P (build of 16 Dec 2026): Pin
-  shared video like screen share; fix(share-media): center its bar so
-  YouTube controls stay clickable; Show clear message when disabled by
-  admin, document /activeRooms visibility; Make maximize work on iPhone.
+  Picks up 7 upstream changes to MiroTalk P2P (build of 17 Dec 2026): Show
+  the real participant count in the toolbar badge, not the grid tile count;
+  Highlight enabled options in lime in the video tile and participant view
+  menus; Highlight enabled toggles in the video tile options menu; and 4
+  more.
 
 dependencies: []
 path: ""
