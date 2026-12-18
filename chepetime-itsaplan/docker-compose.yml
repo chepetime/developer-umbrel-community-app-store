@@ -52,7 +52,7 @@ services:
   postgres:
     # 17, as upstream ships. Pre-18, so the mount stays on .../data — do not
     # copy Multica's pg18 parent-directory mount here.
-    image: postgres:17-alpine@sha256:af0fdbc877fc571fd90e131fc083cd84b6ab35e2123a34192592c016cffb8428
+    image: postgres:17-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
     stop_grace_period: 1m
     environment:
       POSTGRES_USER: itsaplan
