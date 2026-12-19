@@ -4,7 +4,7 @@ name: MiroTalk P2P
 tagline: Anonymous video calls in the browser, peer to peer
 icon: https://raw.githubusercontent.com/chepetime/developer-umbrel-community-app-store/master/chepetime-mirotalk/icon.svg
 category: social
-version: "1.9.15-95"
+version: "1.9.15-96"
 port: 46260
 description: >-
   Share a link, and whoever opens it is in the call. No accounts, no
@@ -40,12 +40,11 @@ repo: https://github.com/miroslavpejic85/mirotalk
 support: https://github.com/miroslavpejic85/mirotalk/issues
 gallery: []
 releaseNotes: >-
-  Picks up 3 upstream changes to MiroTalk P2P (build of 18 Dec 2026): Use
-  SFU's white-on-gray hover in toolbar dropdowns instead of lime, stop the
-  extra settings items from shifting on hover; Accept case-insensitive
-  DESKTOP/MOBILE_VIDEO_RESOLUTION (e.g. VGA) instead of falling back to HD;
-  Mark enabled menu options with a checkmark on a rounded gray highlight
-  instead of lime, add row spacing.
+  Picks up 8 upstream changes to MiroTalk P2P (build of 19 Dec 2026): Show
+  video buttons on hover with optional `Keep video buttons visible` setting;
+  Add active frame around video when screen drawing, lime pen button; Open
+  the whiteboard pinned beside the videos on desktop and tablet, keep the
+  floating window on mobile; and 5 more.
 
 dependencies: []
 path: ""
