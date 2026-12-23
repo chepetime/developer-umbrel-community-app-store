@@ -8,7 +8,7 @@ services:
 
   server:
     # Multi-arch index digest (amd64, arm64).
-    image: linuxserver/smokeping:2.9.0@sha256:23aa3ce22c06536b1e2878cb7e63456119ce9295102580dc4996bdcc122246d1
+    image: linuxserver/smokeping:2.9.0@sha256:5a5907841f4a4f5dae037e704f6a9a4483b1db8bf802e99db0c257c7b7ae76c9
     environment:
       PUID: 1000
       PGID: 1000
