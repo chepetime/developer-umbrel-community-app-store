@@ -6,7 +6,7 @@ name: Maintainerr
 tagline: Rules that decide what leaves your media library, and when
 icon: https://raw.githubusercontent.com/chepetime/developer-umbrel-community-app-store/master/chepetime-maintainerr/icon.svg
 category: media
-version: "3.35.0"
+version: "3.36.0"
 port: 46256
 description: >-
   Maintainerr decides what should leave your library so you do not have to.
@@ -36,11 +36,10 @@ repo: https://github.com/jorenn92/Maintainerr
 support: https://github.com/jorenn92/Maintainerr/issues
 gallery: []
 releaseNotes: >-
-  Maintainerr updated from 3.34.0 to 3.35.0 (149 commits), including: Update
-  the Node base image to 26.15.1 for CVE-2026-143945; Show the size, the
-  files and the path of an item; Handle one collection from its page.
-  Release notes:
-  https://github.com/Maintainerr/Maintainerr/releases/tag/v3.35.0
+  Maintainerr updated from 3.35.0 to 3.36.0 (30 commits), including: Add a
+  "Rule Run Finished" notification; Show all libraries as one list; Allow
+  Trigger Rule Action on manually added items. Release notes:
+  https://github.com/Maintainerr/Maintainerr/releases/tag/v3.36.0
 
 dependencies: []
 permissions:
