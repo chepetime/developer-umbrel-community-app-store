@@ -4,7 +4,7 @@ name: MiroTalk P2P
 tagline: Anonymous video calls in the browser, peer to peer
 icon: https://raw.githubusercontent.com/chepetime/developer-umbrel-community-app-store/master/chepetime-mirotalk/icon.svg
 category: social
-version: "1.9.15-107"
+version: "1.9.15-108"
 port: 46260
 description: >-
   Share a link, and whoever opens it is in the call. No accounts, no
@@ -40,9 +40,10 @@ repo: https://github.com/miroslavpejic85/mirotalk
 support: https://github.com/miroslavpejic85/mirotalk/issues
 gallery: []
 releaseNotes: >-
-  Picks up 20 upstream changes to MiroTalk P2P (build of 30 Dec 2026): Count
-  TRUST_PROXY=true as one proxy; Escape join emails and use configured host
-  URL; Refuse default API_KEY_SECRET on all REST API endpoints; and 17 more.
+  Picks up 5 upstream changes to MiroTalk P2P (build of 1 Jan 2027): Add
+  loop button for files shared from device; Keep yourself off your own main
+  stage in speaker views; Improve responsive layouts, accessibility and RTL
+  on mobile; and 2 more.
 
 dependencies: []
 path: ""
